@@ -1,3 +1,7 @@
+const veyloLinks = {
+  "website": "https://teamveylo.com",
+  "discord": "https://discord.gg/K52B6VZ9bx"
+};
 import React, { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
@@ -497,6 +501,11 @@ function App() {
             </div>
           </section>
 
+<aside className="veylo-promo" aria-label="Veylo Esports">
+  <strong>Veylo Esports</strong>
+  <span>Make the Next Play.</span>
+  <a href={veyloLinks.website}>Explore Veylo</a>
+</aside>
           {/* Right Column: Live Mockup Preview */}
           <section className="min-w-0 rounded-2xl border border-white/[.07] bg-[#1a1c20] p-4 shadow-xl sm:p-6">
             <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
@@ -626,6 +635,11 @@ function App() {
             />
           ))}
         </section>
+<aside className="veylo-promo" aria-label="Play Fortnite or Rocket League?">
+  <strong>Play Fortnite or Rocket League?</strong>
+  <span>Meet the Veylo players and creators.</span>
+  <a href={veyloLinks.discord}>Join the Veylo Discord</a>
+</aside>
       </main>
 
       <footer id="about" className="border-t border-white/[.07] px-5 py-6 text-center text-xs text-[#949ba4]">

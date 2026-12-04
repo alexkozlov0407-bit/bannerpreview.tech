@@ -27,3 +27,10 @@ button { font: inherit; }
 @media (max-width: 640px) {
   .preview-shell { border-radius: 9px; }
 }
+
+.veylo-promo { box-sizing: border-box; width: min(100% - 2rem, 64rem); margin: 1.5rem auto; padding: clamp(1rem, 3vw, 2rem); color: #f4f7ff; background: #080E1D; border: 1px solid #3277FF; border-radius: 1rem; text-align: left; }
+.veylo-promo strong, .veylo-promo span { display: block; }
+.veylo-promo strong { font-size: clamp(1.1rem, 2vw, 1.45rem); line-height: 1.3; }
+.veylo-promo span { margin: .35rem 0 .65rem; }
+.veylo-promo a { display: inline-block; padding: .45rem 0; color: #8FD5FF; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+.veylo-promo a:focus-visible { outline: 2px solid #8FD5FF; outline-offset: 3px; }
