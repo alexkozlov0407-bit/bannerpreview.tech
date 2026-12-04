@@ -400,6 +400,12 @@ function App() {
           </p>
         </section>
 
+        <aside className="veylo-promo" aria-label="Veylo Esports">
+          <strong>Veylo Esports</strong>
+          <span>Make the Next Play.</span>
+          <a href={veyloLinks.website}>Explore Veylo</a>
+        </aside>
+
         {/* Platform Selector Bar */}
         <section className="mb-8" id="platforms">
           <div className="flex items-center justify-between pb-2">
@@ -501,11 +507,6 @@ function App() {
             </div>
           </section>
 
-<aside className="veylo-promo" aria-label="Veylo Esports">
-  <strong>Veylo Esports</strong>
-  <span>Make the Next Play.</span>
-  <a href={veyloLinks.website}>Explore Veylo</a>
-</aside>
           {/* Right Column: Live Mockup Preview */}
           <section className="min-w-0 rounded-2xl border border-white/[.07] bg-[#1a1c20] p-4 shadow-xl sm:p-6">
             <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
