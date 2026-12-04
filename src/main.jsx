@@ -397,12 +397,6 @@ function App() {
           </p>
         </section>
 
-        <aside className="veylo-promo" aria-label="Veylo Esports">
-          <strong>Veylo Esports</strong>
-          <span>Make the Next Play.</span>
-          <a href={veyloLinks.website}>Explore Veylo</a>
-        </aside>
-
         {/* Platform Selector Bar */}
         <section className="mb-8" id="platforms">
           <div className="flex items-center justify-between pb-2">
