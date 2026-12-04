@@ -1,9 +1,6 @@
-const veyloLinks = {
-  "website": "https://teamveylo.com",
-  "discord": "https://discord.gg/K52B6VZ9bx"
-};
 import React, { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
+import { VEYLO_LINKS } from './config/veylo'
 import {
   ArrowDownToLine,
   Check,
@@ -579,6 +576,36 @@ function App() {
           </section>
         </div>
 
+        {/* Veylo Esports Website Ad */}
+        <section
+          aria-label="Veylo Esports"
+          className="mt-6 flex flex-col gap-4 rounded-2xl border border-[#3277FF]/40 bg-[#080E1D] p-5 shadow-xl sm:flex-row sm:items-center sm:justify-between sm:p-6"
+        >
+          <div className="flex items-center gap-4">
+            <img
+              src={VEYLO_LINKS.logo}
+              alt="Veylo Esports"
+              className="h-11 w-11 shrink-0 rounded-xl border border-[#3277FF]/40 object-cover"
+            />
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-[.15em] text-[#8FD5FF]">
+                Veylo Esports
+              </p>
+              <p className="mt-0.5 text-base font-bold text-white sm:text-lg">
+                Make the Next Play.
+              </p>
+            </div>
+          </div>
+          <a
+            href={VEYLO_LINKS.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center justify-center rounded-xl bg-[#3277FF] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#8FD5FF] hover:text-[#080E1D]"
+          >
+            Explore Veylo
+          </a>
+        </section>
+
         {/* Dominant Palette Section */}
         <section className="mt-6 rounded-2xl border border-white/[.07] bg-[#1a1c20] p-5 shadow-xl sm:p-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
@@ -636,11 +663,36 @@ function App() {
             />
           ))}
         </section>
-<aside className="veylo-promo" aria-label="Play Fortnite or Rocket League?">
-  <strong>Play Fortnite or Rocket League?</strong>
-  <span>Meet the Veylo players and creators.</span>
-  <a href={veyloLinks.discord}>Join the Veylo Discord</a>
-</aside>
+
+        {/* Veylo Discord Community Ad */}
+        <section
+          aria-label="Veylo Esports Discord"
+          className="mt-8 flex flex-col gap-4 rounded-2xl border border-[#3277FF]/40 bg-[#080E1D] p-5 shadow-xl sm:flex-row sm:items-center sm:justify-between sm:p-6"
+        >
+          <div className="flex items-center gap-4">
+            <img
+              src={VEYLO_LINKS.logo}
+              alt="Veylo Esports"
+              className="h-11 w-11 shrink-0 rounded-xl border border-[#3277FF]/40 object-cover"
+            />
+            <div>
+              <h2 className="text-base font-bold text-white sm:text-lg">
+                Play Fortnite or Rocket League?
+              </h2>
+              <p className="mt-0.5 text-xs text-[#8FD5FF] sm:text-sm">
+                Meet the Veylo players and creators.
+              </p>
+            </div>
+          </div>
+          <a
+            href={VEYLO_LINKS.discord}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center justify-center rounded-xl border border-[#8FD5FF]/50 bg-[#3277FF]/20 px-5 py-2.5 text-xs font-bold text-[#8FD5FF] transition hover:bg-[#3277FF] hover:text-white"
+          >
+            Join the Veylo Discord
+          </a>
+        </section>
       </main>
 
       <footer id="about" className="border-t border-white/[.07] px-5 py-6 text-center text-xs text-[#949ba4]">
